@@ -5,12 +5,12 @@
 <h3>Exploring the intersection of technology, sociology, and economics. Obsessed with how things work.</h3>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=B7BDF8&center=true&vCenter=true&width=600&lines=Automation+%26+Mechanical+Engineer;Building+Rust+CLI+%26+AI+Tools;Home+Automation+%26+Homelab;Baking+%26+Traditional+Woodworking" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C6A0F6&center=true&vCenter=true&width=600&lines=Automation+%26+Mechanical+Engineer;Building+Rust+CLI+%26+AI+Tools;Home+Automation+%26+Homelab;Baking+%26+Traditional+Woodworking" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://flash-stats.nicholaswilde.io/badge?username=nicholaswilde&increment=false&color=b7bdf8" alt="Profile Views" />
+<img src="https://flash-stats.nicholaswilde.io/badge?username=nicholaswilde&increment=false&labelColor=363a4f&color=b7bdf8" alt="Profile Views" />
 
 </div>
 
@@ -65,18 +65,18 @@ Rust CLI two-factor authentication (2FA / TOTP) application with OS keyring supp
 ## :hammer_and_wrench: Current Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-  <img src="https://img.shields.io/badge/go--task-29BEB0?style=for-the-badge&logo=task&logoColor=white" alt="go-task" />
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white" alt="uv" />
-  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Home_Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant" />
+  <img src="https://img.shields.io/badge/-Rust-f5a97f?style=for-the-badge&logo=rust&logoColor=f5a97f&labelColor=363a4f" alt="Rust" />
+  <img src="https://img.shields.io/badge/-GitHub_Actions-8aadf4?style=for-the-badge&logo=githubactions&logoColor=8aadf4&labelColor=363a4f" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/-Debian-ed8796?style=for-the-badge&logo=debian&logoColor=ed8796&labelColor=363a4f" alt="Debian" />
+  <img src="https://img.shields.io/badge/-Google_Gemini-b7bdf8?style=for-the-badge&logo=googlegemini&logoColor=b7bdf8&labelColor=363a4f" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/-Raspberry_Pi-ee99a0?style=for-the-badge&logo=raspberrypi&logoColor=ee99a0&labelColor=363a4f" alt="Raspberry Pi" />
+  <img src="https://img.shields.io/badge/-go--task-8bd5ca?style=for-the-badge&logo=task&logoColor=8bd5ca&labelColor=363a4f" alt="go-task" />
+  <img src="https://img.shields.io/badge/-ESP32-f0c6c6?style=for-the-badge&logo=espressif&logoColor=f0c6c6&labelColor=363a4f" alt="ESP32" />
+  <img src="https://img.shields.io/badge/-Python-eed49f?style=for-the-badge&logo=python&logoColor=eed49f&labelColor=363a4f" alt="Python" />
+  <img src="https://img.shields.io/badge/-uv-c6a0f6?style=for-the-badge&logo=uv&logoColor=c6a0f6&labelColor=363a4f" alt="uv" />
+  <img src="https://img.shields.io/badge/-MCP-f5bde6?style=for-the-badge&logo=modelcontextprotocol&logoColor=f5bde6&labelColor=363a4f" alt="MCP" />
+  <img src="https://img.shields.io/badge/-Docker-7dc4e4?style=for-the-badge&logo=docker&logoColor=7dc4e4&labelColor=363a4f" alt="Docker" />
+  <img src="https://img.shields.io/badge/-Home_Assistant-91d7e3?style=for-the-badge&logo=homeassistant&logoColor=91d7e3&labelColor=363a4f" alt="Home Assistant" />
 </p>
 
 ---
@@ -100,11 +100,11 @@ Rust CLI two-factor authentication (2FA / TOTP) application with OS keyring supp
 <div align="center">
 
 <a href="mailto:ncwilde43@gmail.com">
-  <img src="https://img.shields.io/badge/Email-ncwilde43%40gmail.com-B7BDF8?style=for-the-badge&logo=gmail&logoColor=1E2030" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-ncwilde43%40gmail.com-b7bdf8?style=for-the-badge&labelColor=363a4f&logo=gmail&logoColor=b7bdf8" alt="Email" />
 </a>
 
 <a href="https://nicholaswilde.io/">
-  <img src="https://img.shields.io/badge/Website-nicholaswilde.io-24273A?style=for-the-badge&logo=safari&logoColor=B7BDF8" alt="Website" />
+  <img src="https://img.shields.io/badge/Website-nicholaswilde.io-a6da95?style=for-the-badge&labelColor=363a4f&logo=safari&logoColor=a6da95" alt="Website" />
 </a>
 
 </div>
@@ -119,3 +119,7 @@ Understand how things work.
 ```
 
 </div>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" alt="Catppuccin Divider" />
+</p>

@@ -145,7 +145,7 @@ When creating or updating GitHub issues, adhere to naming and labeling scheme:
 ## Profile README Conventions
 - Use GitHub emoji shortcodes on section headings (e.g., `:wave:`, `:brain:`, `:rocket:`, `:hammer_and_wrench:`, `:bar_chart:`, `:globe_with_meridians:`).
 - Put `<h1 align="center">Nicholas Wilde</h1>` on line 1 (satisfies `MD041`) and HTML `<h3>` tagline inside `<div align="center">` (avoids `MD001`/`MD026`).
-- Accent palette: Catppuccin Lavender `#B7BDF8`.
+- Accent palette: Catppuccin Macchiato (dark) / Latte (light) multi-accent palette with Surface0 `#363a4f` badge labels.
 - Use canonical Simple Icons slugs on `shields.io` `for-the-badge` badges.
 - Rely on hourly local `./images/*.svg` metrics updated by `.github/workflows/metrics.yml`.
 - Verify changes with `task check` and `rtk rumdl check README.md`.

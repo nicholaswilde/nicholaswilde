@@ -22,8 +22,8 @@ jobs:
       - name: Generate streak
         run: |
           set -xe
-          curl -fSsL 'https://github-readme-streak-stats-eight.vercel.app/?user=${{ github.repository_owner }}&theme=catppuccin-macchiato&hide_border=true&ring=B7BDF8&fire=B7BDF8&currStreakLabel=B7BDF8' -o images/streak-dark.svg
-          curl -fSsL 'https://github-readme-streak-stats-eight.vercel.app/?user=${{ github.repository_owner }}&theme=catppuccin-latte&hide_border=true&ring=7287FD&fire=7287FD&currStreakLabel=7287FD' -o images/streak-light.svg
+          curl -fSsL 'https://github-readme-streak-stats-eight.vercel.app/?user=${{ github.repository_owner }}&theme=catppuccin-macchiato&hide_border=true&ring=c6a0f6&fire=f5a97f&currStreakLabel=8bd5ca&sideLabels=b7bdf8' -o images/streak-dark.svg
+          curl -fSsL 'https://github-readme-streak-stats-eight.vercel.app/?user=${{ github.repository_owner }}&theme=catppuccin-latte&hide_border=true&ring=8839ef&fire=fe640b&currStreakLabel=179299&sideLabels=7287fd' -o images/streak-light.svg
 
       - name: Commit cards
         run: |
