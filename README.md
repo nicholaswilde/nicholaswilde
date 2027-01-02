@@ -99,7 +99,7 @@ Rust CLI two-factor authentication (2FA / TOTP) application with OS keyring supp
 
 <div align="center">
 
-<a href="mailto:ncwilde43@gmail.com">
+<a href="mailto:hello@nicholaswilde.io">
   <img src="https://img.shields.io/badge/Email-ncwilde43%40gmail.com-b7bdf8?style=for-the-badge&labelColor=363a4f&logo=gmail&logoColor=b7bdf8" alt="Email" />
 </a>
 
