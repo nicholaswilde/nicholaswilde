@@ -37,8 +37,11 @@ class TestGitHubProfile(unittest.TestCase):
         
         # We expect specific headers to structure the profile README
         self.assertIn("## :wave: About Me", content, "Missing '## :wave: About Me' section")
-        self.assertIn("## :rocket: Skills Overview", content, "Missing '## :rocket: Skills Overview' section")
-        self.assertIn("## :bar_chart: Coding Activity & Metrics", content, "Missing '## :bar_chart: Coding Activity & Metrics' section")
+        self.assertIn("## :brain: Current Interests", content, "Missing '## :brain: Current Interests' section")
+        self.assertIn("## :rocket: Highlighted Projects", content, "Missing '## :rocket: Highlighted Projects' section")
+        self.assertIn("## :hammer_and_wrench: Current Stack", content, "Missing '## :hammer_and_wrench: Current Stack' section")
+        self.assertIn("## :bar_chart: GitHub Stats", content, "Missing '## :bar_chart: GitHub Stats' section")
+        self.assertIn("## :globe_with_meridians: Connection", content, "Missing '## :globe_with_meridians: Connection' section")
 
     def test_taskfile_exists_and_has_required_tasks(self):
         taskfile_path = os.path.join(self.workspace_root, "Taskfile.yaml")
