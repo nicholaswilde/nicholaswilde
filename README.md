@@ -52,7 +52,7 @@ Baking
 
 Catppuccin-themed weather station and desk clock for the ESP32 Cheap Yellow Display (CYD) built with LVGL v8 and Open-Meteo/OWM.
 
-### :salad: [recipes](https://github.com/nicholaswilde/recipes)
+### :green_salad: [recipes](https://github.com/nicholaswilde/recipes)
 
 Open-source collection of baking and cooking recipes written in Cooklang.
 
