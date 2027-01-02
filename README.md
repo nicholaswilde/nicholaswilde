@@ -10,7 +10,7 @@
 
 <br/>
 
-<img src="https://flash-stats.nicholaswilde.io/badge?username=nicholaswilde&increment=false&labelColor=363a4f&color=b7bdf8" alt="Profile Views" />
+<img src="https://flash-stats.nicholaswilde.io/badge?username=nicholaswilde&labelColor=363a4f&color=b7bdf8" alt="Profile Views" />
 
 </div>
 
